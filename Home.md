@@ -12,25 +12,25 @@ Welcome to the official documentation for our **Privileged Access Management (PA
 ## 📚 Table of Contents
 
 ### 🔹 Foundations
-- [Introduction](01_introduction.md)
-- [Background and Motivation](02_background.md)
-- [Solution Overview](03_solution_overview.md)
+- [Introduction](Introduction.md)
+- [Background and Motivation](Background.md)
+- [Solution Overview](Solution_overview.md)
 
 ### 🔹 Infrastructure
-- [Lab Architecture](04_lab_architecture.md)
-- [Installation and Configuration](05_installation_configuration.md)
+- [Lab Architecture](Lab_architecture.md)
+- [Installation and Configuration](Installation_configuration.md)
 
 ### 🔹 Practical Use Cases
-- [Use Cases Overview](06_use_cases.md)
+- [Use Cases Overview](UseCases.md)
 
 ### 🔹 Operational Monitoring
-- [Monitoring, Dashboards & Compliance](07_monitoring_reporting.md)
+- [Monitoring, Dashboards & Compliance](Monitoring_reporting.md)
 
 ### 🔹 Comparative Analysis
-- [Comparison with Industry Leaders](08_solution_comparison.md)
+- [Comparison with Industry Leaders](Solution_comparison.md)
 
 ### 🔹 Wrap-Up
-- [Conclusion & Next Steps](09_conclusion.md)
+- [Conclusion & Next Steps](Conclusion.md)
 
 ## 🧩 What is PAM360?
 
