@@ -12,7 +12,7 @@ Welcome to the official documentation for our **Privileged Access Management (PA
 ## 📚 Table of Contents
 
 ### 🔹 Foundations
-- [[Introduction]]
+- [Introduction](Introduction.md)
 - [[Background]]
 - [[Solution_overview]]
 
