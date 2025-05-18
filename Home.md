@@ -12,8 +12,8 @@ Welcome to the official documentation for our **Privileged Access Management (PA
 ## 📚 Table of Contents
 
 ### 🔹 Foundations
-- [Introduction](Introduction.md)
-- [Background and Motivation](Background.md)
+- [[Introdution]]
+- [[Background]]
 - [Solution Overview](Solution_overview.md)
 
 ### 🔹 Infrastructure
@@ -30,7 +30,7 @@ Welcome to the official documentation for our **Privileged Access Management (PA
 - [Comparison with Industry Leaders](Solution_comparison.md)
 
 ### 🔹 Wrap-Up
-- [Conclusion & Next Steps](Conclusion.md)
+- [Conclusion & Next Steps](onclusion.md)
 
 ## 🧩 What is PAM360?
 
