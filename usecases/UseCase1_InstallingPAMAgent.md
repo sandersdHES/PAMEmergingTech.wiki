@@ -50,11 +50,11 @@ This establishes trust for outbound HTTPS communication between agent and server
 - Set SSL Certificate Installed = Yes
 - Use the Agent Key from the PAM360 Web UI under Admin → PAM360 Agent
 
-![image.png](../images/image%2010.png)
+![image.png](images/image%2010.png)
 
-![image.png](../images/image%2011.png)
+![image.png](images/image%2011.png)
 
-![image.png](../images/image%2012.png)
+![image.png](images/image%2012.png)
 
 ### Step 7: Verify Agent Registration
 
@@ -64,11 +64,11 @@ After successful installation
 
 Verifying pam agent into PAM360 console
 
-![image.png](../images/image%2013.png)
+![image.png](images/image%2013.png)
 
-![image.png](../images/image%2014.png)
+![image.png](images/image%2014.png)
 
-![image.png](../images/image%2015.png)
+![image.png](images/image%2015.png)
 
 ### Conclusion
 
