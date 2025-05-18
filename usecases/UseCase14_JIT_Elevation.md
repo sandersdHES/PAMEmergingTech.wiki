@@ -44,7 +44,7 @@ This aligns with Zero Trust and least-privilege access best practices.
 
 2. Check the box “Elevate account by adding it to local/security groups”
 
-![image.png](../images/jit1.png)
+![image.png](images/jit1.png)
 
 This tells PAM360 to temporarily add the account to a Windows security group during an approved access session.
 
@@ -58,7 +58,7 @@ A list of local or domain security groups will appear. Select one or more groups
 
 - Any custom high-privilege group
 
-![image.png](../images/jit2.png)
+![image.png](images/jit2.png)
 
 These groups define what elevated rights the user will gain during their session.
 
@@ -72,7 +72,7 @@ Select an administrator account that PAM360 will use to:
 
 The account must have permission to manage group membership on the resource.
 
-![image.png](../images/jit3.png)
+![image.png](images/jit3.png)
 
 This step ensures automation of the elevation process.
 

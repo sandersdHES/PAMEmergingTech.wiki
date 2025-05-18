@@ -32,7 +32,7 @@ The **passphrase** acts as a **local encryption key** for securing your personal
 > Your passphrase is used to **locally encrypt** your data within PAM360. Without it, no one—including administrators—can view or decrypt your personal entries. This is a core principle of **zero-knowledge encryption**.
 > 
 
-![image.png](../images/image%2040.png)
+![image.png](images/image%2040.png)
 
 PAM360 enforces complexity by default to protect your data against brute-force and dictionary attacks.
 
@@ -43,7 +43,7 @@ Ensure your passphrase meets the following conditions:
 
 **Tip**: Use a passphrase that is strong but memorable (e.g., a sentence or phrase with symbols).
 
-![image.png](../images/image%2041.png)
+![image.png](images/image%2041.png)
 
 ### Step 2 : Re-access Your Personal Vault
 
@@ -51,7 +51,7 @@ Whenever you revisit the **Personal** section, PAM360 will request your passphra
 
 If entered correctly, you'll regain access to all personal entries in your encrypted store.
 
-![image.png](../images/image%2042.png)
+![image.png](images/image%2042.png)
 
 ### Step 3: Use the Four Default Personal Data Categories
 
@@ -66,7 +66,7 @@ Each category allows you to store detailed, encrypted entries that only you can 
 
 Example with for bank accounts :
 
-![image.png](../images/image%2043.png)
+![image.png](images/image%2043.png)
 
 ### Step 4: What If You Forget Your Passphrase?
 

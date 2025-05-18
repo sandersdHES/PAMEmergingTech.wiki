@@ -33,7 +33,7 @@ We will walk through the process of:
     - Viewing shared passwords
     - No management or administrative rights
         
-        ![image.png](../images/image%2018.png)
+        ![image.png](images/image%2018.png)
         
     
     You can also define custom roles if default ones don’t fit your use case. Learn more
@@ -46,14 +46,14 @@ We will walk through the process of:
         - This sends login credentials to the user's email
     3. Leave remaining fields as default and click **Add User**
 
-![image.png](../images/image%2019.png)
+![image.png](images/image%2019.png)
 
 The new user receives an email with:
 
 - Role description
 - Login credentials
 
-![image.png](../images/image%2020.png)
+![image.png](images/image%2020.png)
 
 ### Step 2: Share Resources with the User
 
@@ -64,28 +64,28 @@ By default, the user has **no access to resources**.
 3. Choose **Share > Share Resource**
 4. Grant **View Passwords** permission only
 
-![image.png](../images/image%2021.png)
+![image.png](images/image%2021.png)
 
 ### Step 3: First Login
 
 1. Log in as the new user
 2. The system prompts a **password change** for security
 
-![image.png](../images/image%2022.png)
+![image.png](images/image%2022.png)
 
 After login, the user will:
 
 - Be directed to the **Resources** tab
 - See only the machines that were shared
 
-![image.png](../images/image%2023.png)
+![image.png](images/image%2023.png)
 
 When the user opens a resource:
 
 - Only **“View”** and **“Verify Password”** actions are available
 - Options like **“Change Password”** are disabled (greyed out)
 
-![image.png](../images/image%2024.png)
+![image.png](images/image%2024.png)
 
 ### Step 4: Set Up Access Control Policy
 
@@ -96,19 +96,19 @@ To go further and restrict access based on time, approval, or session, enable **
 3. Define **Approvers** (e.g., Admin account)
     - They will review and approve access requests
         
-        ![image.png](../images/image%2025.png)
+        ![image.png](images/image%2025.png)
         
 4. Define **Exempt Users** (e.g., Admins with auto-access)
     
-    ![image.png](../images/image%2026.png)
+    ![image.png](images/image%2026.png)
     
 5. Configure advanced options as shown in the printscreen
     
-    ![image.png](../images/image%2027.png)
+    ![image.png](images/image%2027.png)
     
 6. (Optional) Skip manual approval for specific time windows
     
-    ![image.png](../images/image%2028.png)
+    ![image.png](images/image%2028.png)
     
 
 Click **Save & Activate**
@@ -123,45 +123,45 @@ Click **Save & Activate**
 3. Click **Request** to request password access
 - Now go back and connect with the password user we’ve created previously. If you navigate to the resources and then click on it, notice the password is not visible and replace by a “Request” button
 
-![image.png](../images/image%2029.png)
+![image.png](images/image%2029.png)
 
 - Fill in a reason and select **“Now”** for access time
 
-![image.png](../images/image%2030.png)
+![image.png](images/image%2030.png)
 
 - Admin logs in and sees the request on the dashboard
 
-![image.png](../images/image%2031.png)
+![image.png](images/image%2031.png)
 
 - Go to **Admin > Access Review > Password Access Requests**
 
-![image.png](../images/image%2032.png)
+![image.png](images/image%2032.png)
 
 You will have the list of request password with the field “Process request”
 
-![image.png](../images/image%2033.png)
+![image.png](images/image%2033.png)
 
 - Click **Process Request > Approve** and add a reason
 
-![image.png](../images/image%2034.png)
+![image.png](images/image%2034.png)
 
 - The user will be notified by mail that the password is now accessible, along with approval details
 
-![image.png](../images/image%2035.png)
+![image.png](images/image%2035.png)
 
 - Go back to previously created user and click on “Check out”. It will prompt you a message telling you that you have 30 minutes and then the password will be revoked back. Click on “Check out” again.
 
-![image.png](../images/image%2036.png)
+![image.png](images/image%2036.png)
 
 You can now access the machine and see the password.
 
-![image.png](../images/image%2037.png)
+![image.png](images/image%2037.png)
 
-![image.png](../images/image%2038.png)
+![image.png](images/image%2038.png)
 
 - Once this is done, click on check-in. If you try to login again, it will fail since you need a new approval to connect to the machine after checking in !
 
-![image.png](../images/image%2039.png)
+![image.png](images/image%2039.png)
 
 > If the admin **rejects the request**, the user receives a denial email. The password remains inaccessible, but the user can still submit a new request later.
 > 

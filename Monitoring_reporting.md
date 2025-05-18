@@ -146,6 +146,6 @@ PAM360 makes it simple to generate compliance reports through a guided process:
 
 Here is an example of a generated report :
 
-[ISO27001Requirement-May_8_9_04_31.pdf](ISO27001Requirement-May_8_9_04_31.pdf)
+[ISO27001Requirement-May_8_9_04_31.pdf](files/ISO27001Requirement-May_8_9_04_31.pdf)
 
 All reports in PAM360 can be generated manually, customized to fit specific audit criteria, and scheduled for regular delivery—ensuring continuous monitoring and streamlined reporting for both operational teams and executives.

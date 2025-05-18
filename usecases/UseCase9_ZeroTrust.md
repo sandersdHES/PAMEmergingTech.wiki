@@ -35,7 +35,7 @@ PAM360 has also the capabilities of enabling Zero Trust with its software soluti
 
 Let’s see PAM360’s approach on this topic :
 
-![image.png](../images/image%2066.png)
+![image.png](images/image%2066.png)
 
 1. **Validate Users and Resources**
     - The first step is to confirm the identity and integrity of both users and the resources they are trying to access. This often involves verifying credentials, roles, and device security posture.
@@ -46,7 +46,7 @@ Let’s see PAM360’s approach on this topic :
 
 Now how does PAM360 implement Zero Trust ?
 
-![image.png](../images/image%2067.png)
+![image.png](images/image%2067.png)
 
 - **Installing PAM360 Agent in User Devices and Resources**
     - Deploying PAM360 agents on endpoints and critical resources to enable monitoring, enforcement, and access control.
@@ -107,16 +107,16 @@ This dynamic model enables **fine-grained and adaptive access control**, alignin
 1. Log in as a **Privileged Administrator**
 2. Navigate to **Admin > Zero Trust > Configuration**
 
-![zt-implementation-2.PNG](../images/f3f1b5d6-e0b1-4ea6-83a1-29f1da166f80.png)
+![zt-implementation-2.PNG](images/f3f1b5d6-e0b1-4ea6-83a1-29f1da166f80.png)
 
 Here, you’ll see **parameters** that influence **User** and **Resource Trust Scores**. 
 
 - **Authentication Factors**: MFA usage, IP reputation, login history
 - **Device Context**: Type of device used, browser safety, OS patch level
 
-![image.png](../images/image%2068.png)
+![image.png](images/image%2068.png)
 
-![image.png](../images/image%2069.png)
+![image.png](images/image%2069.png)
 
 ### Step 2: Customize Trust Score Weightage
 
@@ -126,9 +126,9 @@ Here, you can **assign weights** (0–10) to each parameter. The **total score i
 
 The score will be adapted depending on if a parametric condition is met or not.
 
-![image.png](../images/image%2070.png)
+![image.png](images/image%2070.png)
 
-![image.png](../images/image%2071.png)
+![image.png](images/image%2071.png)
 
 ### Step 3: Create a Zero Trust Access Policy
 
@@ -150,7 +150,7 @@ Now prepare your first policy
 - Name it **“Privileged Policy”**
 - Configure conditions as shown:
 
-![image.png](../images/image%2072.png)
+![image.png](images/image%2072.png)
 
 ### Step 4: Approve the Policy (If Required)
 
@@ -161,19 +161,19 @@ If policy approval is enabled:
 1. Go to **Admin > Access Policies > Process Request**
 2. Approve or reject pending policy requests
 
-![image.png](../images/image%2073.png)
+![image.png](images/image%2073.png)
 
-![image.png](../images/image%2074.png)
+![image.png](images/image%2074.png)
 
 ### Step 5 : Apply the Policy to a Resource Group
 
 1. Navigate to **Groups > Add Group > Static Group**
     
-    ![image.png](../images/image%2075.png)
+    ![image.png](images/image%2075.png)
     
 2. Select the **Linux machine** (or relevant resource) to include in the group
     
-    ![image.png](../images/image%2076.png)
+    ![image.png](images/image%2076.png)
     
 3. Assign your **Zero Trust Policy** to this group from the group settings
 
@@ -184,11 +184,11 @@ Try logging in to the Linux machine using a **test user** with a low trust score
 - PAM360 will **evaluate trust conditions in real-time**
 - If the user's context doesn’t satisfy the policy, access is denied
 
-![image.png](../images/0481f7c7-f029-4748-88c6-db13489ae867.png)
+![image.png](images/0481f7c7-f029-4748-88c6-db13489ae867.png)
 
 The user also receives an email notification explaining the reason for denial and suggesting to contact an administrator
 
-![image.png](../images/image%2077.png)
+![image.png](images/image%2077.png)
 
 ### Conclusion
 

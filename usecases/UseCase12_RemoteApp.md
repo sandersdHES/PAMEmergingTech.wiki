@@ -44,7 +44,7 @@ Once your environment is ready:
     > ⚠️ Only Windows OS is supported for RemoteApp
     > 
 
-![image.png](../images/image%2093.png)
+![image.png](images/image%2093.png)
 
 ### Step 3: Select the Applications
 
@@ -53,9 +53,9 @@ In the Remote App configuration:
 - Select the applications (e.g., **WordPad**) you wish to make accessible
 - These will be the **only apps** available for selected users
 
-![image.png](../images/image%2094.png)
+![image.png](images/image%2094.png)
 
-![image.png](../images/image%2095.png)
+![image.png](images/image%2095.png)
 
 ### Step 4: Associate RemoteApps with a Resource
 
@@ -65,11 +65,11 @@ To apply RemoteApp restrictions to a specific machine:
 2. Select the target Windows VM
 3. Click **Associate > Associate RemoteApp**
 
-![image.png](../images/image%2096.png)
+![image.png](images/image%2096.png)
 
 1. Choose the app(s) you want to allow (e.g., WordPad)
 
-![image.png](../images/image%2097.png)
+![image.png](images/image%2097.png)
 
 ### Step 5: Create a Restricted User
 
@@ -78,7 +78,7 @@ Create a user with the **Connection User** role:
 - This role allows **launching apps only**, without access to credentials or passwords
 - Navigate to **Admin > Users > Add User**, and select **Connection User** as the role
 
-![image.png](../images/image%2098.png)
+![image.png](images/image%2098.png)
 
 ### Step 6: Share the Resource (RemoteApp Only)
 
@@ -88,9 +88,9 @@ Now that the user and the app are ready:
 2. Under sharing settings, select **RemoteApp Only**
 3. Choose **WordPad** from the list of available apps
 
-![image.png](../images/image%2099.png)
+![image.png](images/image%2099.png)
 
-![image.png](../images/image%20100.png)
+![image.png](images/image%20100.png)
 
 ### Step 7: Connect to the RemoteApp
 
@@ -99,12 +99,12 @@ The user can now:
 1. Go to **Connections** in PAM360
 2. Click on the Windows VM shared with them
     
-    ![image.png](../images/61983fe2-96db-450a-be94-5c65e6c73c74.png)
+    ![image.png](images/61983fe2-96db-450a-be94-5c65e6c73c74.png)
     
 
 PAM360 launches **only the specified app** (e.g., WordPad) in a remote session—**no desktop access is granted**.
 
-![image.png](../images/da181bb7-1782-44f7-ba72-59897d133900.png)
+![image.png](images/da181bb7-1782-44f7-ba72-59897d133900.png)
 
 ### Conclusion
 

@@ -58,11 +58,11 @@ Go to your Windows Server and create a new Active Directory. You can follow the 
 
 Be sure to create a new domain and a new forest. You can name it as you want, but for the sake of this PoC we will use **pampoc.ch**.
 
-![image.png](../images/2025-05-08_11h21_23.png)
+![image.png](images/2025-05-08_11h21_23.png)
 
 Also promote your server to a domain controller.
 
-![image.png](../images/2025-05-08_11h18_51.png)
+![image.png](images/2025-05-08_11h18_51.png)
 
 ### Step 2: Create Users in Active Directory
 
@@ -119,7 +119,7 @@ You will need to adapt the hosts file of your Windows 10 VM to be able to resolv
 127.0.0.1 ADPAM.pampoc.ch ADPAM
 ```
 
-![image.png](../images/2025-05-08_12h57_29.png)
+![image.png](images/2025-05-08_12h57_29.png)
 
 - Go to your Windows 10 VM and join it to the domain you just created.
 - Right-click on **This PC** and select **Properties**.
@@ -127,12 +127,12 @@ You will need to adapt the hosts file of your Windows 10 VM to be able to resolv
 - Click on **Change** and select **Domain**.
 - Enter the domain name (e.g., `pampoc.ch`) and click **OK**.
 
-![image.png](../images/2025-05-08_13h05_01.png)
+![image.png](images/2025-05-08_13h05_01.png)
 
 - Enter the credentials of a domain admin account when prompted.
 - Change the DNS settings of the Windows 10 VM to point to the IP address of the Active Directory server.
 
-![image.png](../images/2025-05-08_13h07_03.png)
+![image.png](images/2025-05-08_13h07_03.png)
 
 - Restart the VM to apply the changes.
 
@@ -146,15 +146,15 @@ You will need to adapt the hosts file of your Windows 10 VM to be able to resolv
     - **Domain Name**: `pampoc.ch`
     - Click on **Fetch Groups & OUs** to import the groups and OUs from the Active Directory.
 
-![image.png](../images/2025-05-08_13h21_57.png)
+![image.png](images/2025-05-08_13h21_57.png)
 
 3. Select the groups and OUs you want to import into PAM360. You can also select the users you want to import.
 
-![image.png](../images/2025-05-08_13h23_00.png)
+![image.png](images/2025-05-08_13h23_00.png)
 
 You will see that all the users from the AD have been imported into **Users** in PAM360.
 
-![image.png](../images/2025-05-08_13h39_08.png)
+![image.png](images/2025-05-08_13h39_08.png)
 
 5. Repeat the process in **Resources** => **Discover Accounts**.
 
@@ -162,9 +162,9 @@ After this you will be able to connect to your Windows 10 VM using the credentia
 
 Go to **Connections** and select the Windows 10 VM. You will see local and domain accounts.
 
-![image.png](../images/image%2016.png)
+![image.png](images/image%2016.png)
 
-![image.png](../images/image%2017.png)
+![image.png](images/image%2017.png)
 
 ### Conclusion
 

@@ -28,7 +28,7 @@ This will generate:
 - `github_pam360_key` → Private key
 - `github_pam360_key.pub` → Public key
 
-![image.png](../images/image%2078.png)
+![image.png](images/image%2078.png)
 
 **Alternative**: PAM360 can also generate the key pair for you (with passphrase) via its **SSH Key Management** feature. This will be showcased in the use case 6.xx
 
@@ -39,7 +39,7 @@ This will generate:
 3. Provide a name like `pam360 test`
 4. Paste the contents of your `github_pam360_key.pub` file
 
-![image.png](../images/image%2079.png)
+![image.png](images/image%2079.png)
 
 ### Step 3: Store the Private Key in PAM360
 
@@ -51,7 +51,7 @@ This will generate:
     - **Associated User/Team**
     - **Expiration Policy**, etc.
 
-![image.png](../images/image%2080.png)
+![image.png](images/image%2080.png)
 
 PAM360 ensures the key is encrypted at rest and access-controlled.
 

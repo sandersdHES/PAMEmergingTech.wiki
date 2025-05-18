@@ -26,7 +26,7 @@ In this example, we will:
 
 We have already created a small Flask app for you implementing a basic login page, with 2FA as a second criteria to login. 
 
-[pam360_totp_demo-master.zip](../files/pam360_totp_demo-master.zip)
+[pam360_totp_demo-master.zip](files/pam360_totp_demo-master.zip)
 
 - Download the TOTP demo app
 - Extract the code and push it to your own **GitHub repository**
@@ -35,13 +35,13 @@ We have already created a small Flask app for you implementing a basic login pag
     - Use **Free (F1)** pricing tier
     - Select Python as the runtime (latest version recommended)
         
-        ![image.png](../images/image%2058.png)
+        ![image.png](images/image%2058.png)
         
     - In the **Deployment Center** of the Web App:
         - Connect it to your GitHub repository
         - Deploy from the branch your code is hosted on
 
-![image.png](../images/image%2059.png)
+![image.png](images/image%2059.png)
 
 Ensure the application deploys correctly
 
@@ -57,7 +57,7 @@ Ensure the application deploys correctly
     - **Resource URL**: Use the Azure Web App URL
     - **Session Recording**: Enable both options
 
-![image.png](../images/image%2060.png)
+![image.png](images/image%2060.png)
 
 ### Step 3: Add the Demo Account
 
@@ -70,7 +70,7 @@ Ensure the application deploys correctly
     > ⚠️ Note: Once saved, the TOTP Secret cannot be retrieved
     > 
 
-![image.png](../images/image%2061.png)
+![image.png](images/image%2061.png)
 
 ### Step 4: Install and Configure the PAM360 Browser Extension
 
@@ -79,14 +79,14 @@ We will also install PAM browser Extension so that you can access, record websit
 1. Open **Edge > Extensions**
 2. Enable **Allow extensions from other stores**
     
-    ![image.png](../images/image%2062.png)
+    ![image.png](images/image%2062.png)
     
 3. Install the [ManageEngine PAM360 Extension](https://chromewebstore.google.com/detail/manageengine-pam360/cdkfhfalbgbjedofghkapcgeodemhghp)
 4. Click on the extension icon and configure:
     - **Server**: `http://localhost`
     - **Port**: `8282`
 
-![image.png](../images/0e94ec85-f247-4bc2-a07b-99a840eabe1c.png)
+![image.png](images/0e94ec85-f247-4bc2-a07b-99a840eabe1c.png)
 
 ### Step 5: Access the Web App via PAM360
 
@@ -95,7 +95,7 @@ This extension will open up all resources currently available on PAM.
 1. In the extension, select your Web App resource
 2. Choose **HTTPS Gateway Connection**
     
-    ![image.png](../images/image%2063.png)
+    ![image.png](images/image%2063.png)
     
 - The extension will **autofill the username, password, and TOTP**
 - The login form is submitted, and the session is recorded
@@ -103,7 +103,7 @@ This extension will open up all resources currently available on PAM.
 > 💡 If autofill fails, you can manually access the Account Details in PAM360 to retrieve the password and TOTP code.
 > 
 > 
-> ![image.png](../images/image%2064.png)
+> ![image.png](images/image%2064.png)
 > 
 
 ### Step 6: Verify Successful Login
@@ -114,7 +114,7 @@ After correct autofill, the demo app authenticates and shows a **successful logi
 - PAM360 can generate valid time-based codes
 - Login automation with PAM360 browser extension works as expected
 
-![image.png](../images/image%2065.png)
+![image.png](images/image%2065.png)
 
 ### Conclusion
 

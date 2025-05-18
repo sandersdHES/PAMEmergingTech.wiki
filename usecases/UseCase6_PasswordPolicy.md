@@ -26,7 +26,7 @@ As an **Administrator** or a **Password User** with the right permissions:
 
 This ensures that the password is **updated both in PAM360 and on the remote Windows machine**, keeping them in sync.
 
-![image.png](../images/image%2044.png)
+![image.png](images/image%2044.png)
 
 Passwords are automatically stored and encrypted, and can be retrieved or rotated as needed.
 
@@ -55,9 +55,9 @@ You can also define custom policies with the following parameters:
 1. From the **Dashboard**, click on **Policy Violations** at the top
 2. This provides an overview of passwords that **do not comply** with the policy assigned to their resource
     
-    ![image.png](../images/image%2045.png)
+    ![image.png](images/image%2045.png)
     
-    ![image.png](../images/image%2046.png)
+    ![image.png](images/image%2046.png)
     
 
 ### Step 4: Review Violations Per Resource
@@ -66,7 +66,7 @@ You can also define custom policies with the following parameters:
 2. Click **Policy Violations**
 3. You will see a detailed list of all **non-compliant accounts**
 
-![image.png](../images/image%2047.png)
+![image.png](images/image%2047.png)
 
 ### Step 5: Perform a Bulk Password Reset
 
@@ -79,11 +79,11 @@ To resolve the violations:
     - Enable **Apply password changes to remote resource(s)**
     - Enable **Send email notification to users**
 
-![image.png](../images/image%2048.png)
+![image.png](images/image%2048.png)
 
 - The system will prompt you to select the users that will receive the email notifications. Let’s only send the email to the Administrators.
 
-![image.png](../images/image%2049.png)
+![image.png](images/image%2049.png)
 
 ### Step 6: Bulk Operation Execution and Audit Trail
 
@@ -93,7 +93,7 @@ Once triggered:
 - If remote sync is configured, changes are applied directly to the machines
 - You can monitor the operation via **Audit > Resource Audit**
 
-![image.png](../images/image%2050.png)
+![image.png](images/image%2050.png)
 
 An email is sent to the selected users, summarizing:
 
@@ -101,9 +101,9 @@ An email is sent to the selected users, summarizing:
 - New password status
 - Operation success/failure per resource
 
-![image.png](../images/image%2051.png)
+![image.png](images/image%2051.png)
 
-![image.png](../images/image%2052.png)
+![image.png](images/image%2052.png)
 
 ### Step 7: Test
 
@@ -112,11 +112,11 @@ Go back to **Resources** and confirm that:
 - Passwords were successfully changed
 - Accounts now show as **compliant** with their assigned password policies
 
-![image.png](../images/image%2053.png)
+![image.png](images/image%2053.png)
 
 As a final test, try connecting to one of the resources (e.g., a Linux machine) using the **newly reset password** to verify proper synchronization.
 
-![image.png](../images/image%2054.png)
+![image.png](images/image%2054.png)
 
 ### Conclusion
 

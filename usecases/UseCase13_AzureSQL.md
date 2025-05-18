@@ -24,7 +24,7 @@ In today’s digital landscape, **data is a core asset**, and protecting access 
 1. In the **Azure Portal**, create a new resource
 2. Choose **“SQL Database”** and select the option for a **Single Database**
     
-    ![image.png](../images/image%20101.png)
+    ![image.png](images/image%20101.png)
     
 3. Fill in required details and create a new **Azure SQL Server** if needed
     - **Authentication**: Use SQL authentication
@@ -32,11 +32,11 @@ In today’s digital landscape, **data is a core asset**, and protecting access 
     - Select a **public endpoint**
     - Enable **“Allow Azure services to access server”** under firewall rules
         
-        ![image.png](../images/8da32bc5-62f4-429e-93ff-c8404f809023.png)
+        ![image.png](images/8da32bc5-62f4-429e-93ff-c8404f809023.png)
         
     - Select **“Default”** under Connection policy
         
-        ![image.png](../images/985cea16-b778-4adb-94cf-0d50833446fb.png)
+        ![image.png](images/985cea16-b778-4adb-94cf-0d50833446fb.png)
         
 
 ### Step 2: Add the Database as a Resource in PAM360
@@ -47,7 +47,7 @@ In today’s digital landscape, **data is a core asset**, and protecting access 
     - **Resource Type**: Select **MS SQL Server**
     - Leave other settings as default
 
-![image.png](../images/image%20102.png)
+![image.png](images/image%20102.png)
 
 ### Step 3: Add the Admin Account
 
@@ -57,7 +57,7 @@ In today’s digital landscape, **data is a core asset**, and protecting access 
     - ✅ **Password Reset**
     - ✅ **Session Recording SQL**
 
-![image.png](../images/image%20103.png)
+![image.png](images/image%20103.png)
 
 ### Step 4: Configure Remote Password Reset
 
@@ -68,7 +68,7 @@ In today’s digital landscape, **data is a core asset**, and protecting access 
     - **MSSQL Admin Account**: Select the previously added admin user
         - This user will be used to **rotate and reset** passwords remotely
             
-            ![image.png](../images/image%20104.png)
+            ![image.png](images/image%20104.png)
             
 
 ### Step 5: Connect and Validate
@@ -76,7 +76,7 @@ In today’s digital landscape, **data is a core asset**, and protecting access 
 1. Use PAM360 to launch a session to your Azure SQL Database
 2. You'll be logged in as the **admin user**, and default database will auto-load
 
-![image.png](../images/image%20105.png)
+![image.png](images/image%20105.png)
 
 ### Step 6: Add a Test User to the Database
 
@@ -100,7 +100,7 @@ Unlike on-premise SQL Server, **Azure SQL** restricts access to these views — 
 
 You’ll need to **manually register each database user**.
 
-![image.png](../images/image%20106.png)
+![image.png](images/image%20106.png)
 
 ### Step 7: Test Database Access
 
@@ -112,7 +112,7 @@ SELECT name FROM sys.databases;
 
 You should see both `admin` and `pamuser` active.
 
-![image.png](../images/image%20107.png)
+![image.png](images/image%20107.png)
 
 ### Step 8: Monitor Access with SQL Session Recording
 
@@ -120,9 +120,9 @@ You should see both `admin` and `pamuser` active.
 2. Review session recordings for SQL activity
 3. Track executed queries and user behavior for compliance and accountability
 
-![image.png](../images/image%20108.png)
+![image.png](images/image%20108.png)
 
-![image.png](../images/image%20109.png)
+![image.png](images/image%20109.png)
 
 ### Conclusion
 

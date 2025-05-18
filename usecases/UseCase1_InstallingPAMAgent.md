@@ -12,7 +12,7 @@ The PAM360 Agent is designed for systems that:
 
 It supports both Windows and Linux platforms and enables a certificate-based trust model.
 
-[Official DOcumentation - PAM360 Agent](https://www.manageengine.com/privileged-access-management/help/installing-pam360-agent.html)
+[Official Documentation - PAM360 Agent](https://www.manageengine.com/privileged-access-management/help/installing-pam360-agent.html)
 
 ### Objective
 

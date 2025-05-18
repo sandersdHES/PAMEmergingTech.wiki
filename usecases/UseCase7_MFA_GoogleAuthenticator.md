@@ -28,7 +28,7 @@ Access your PAM360 web portal, e.g.:
 - Choose **Google Authenticator** as your 2FA method.
 - Save the configuration.
 
-![image.png](../images/image%2055.png)
+![image.png](images/image%2055.png)
 
 ### Step 3: **Assign MFA to Specific Users**
 
@@ -36,7 +36,7 @@ Access your PAM360 web portal, e.g.:
 - Select the users who should use MFA.
 - Click **“Enroll”** for each user.
 
-![image.png](../images/image%2056.png)
+![image.png](images/image%2056.png)
 
 ### Step 4: **First-Time Login for Users**
 
@@ -46,7 +46,7 @@ The next time a user logs in:
 - User must scan it using the **Google Authenticator app** on their phone.
 - They’ll enter the **6-digit OTP** to complete login.
     
-    ![image.png](../images/image%2057.png)
+    ![image.png](images/image%2057.png)
     
 
 ### Step 5: **(Optional) Enforce MFA for All Users**

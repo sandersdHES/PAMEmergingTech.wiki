@@ -43,7 +43,7 @@ In PAM360, navigate to **SSH Keys > Add SSH Key** and fill in the required field
 - **Key Type**: RSA
 - **Key Length**: 2048 or 4096 bits
 
-![image.png](../images/image%2081.png)
+![image.png](images/image%2081.png)
 
 ### Step 2: Associate the Key with a Linux Resource
 
@@ -57,7 +57,7 @@ After generating the key:
 
 Only accounts with appropriate permissions will have the public key deployed, and access will be governed by PAM360’s policies.
 
-![image.png](../images/image%2082.png)
+![image.png](images/image%2082.png)
 
 ### Step 3: Configure PAM360 to Use the Key for Login
 
@@ -67,7 +67,7 @@ Only accounts with appropriate permissions will have the public key deployed, an
 
 This ensures all SSH sessions initiated via PAM360 use the private key, enhancing security and traceability.
 
-![image.png](../images/image%2083.png)
+![image.png](images/image%2083.png)
 
 ### Step 4: Test the SSH Connection
 
@@ -86,7 +86,7 @@ Accepted publickey for admin
 
 This confirms that key-based authentication is working.
 
-![image.png](../images/image%2084.png)
+![image.png](images/image%2084.png)
 
 ### Optional: Set Up SSH Key Rotation
 
@@ -96,12 +96,12 @@ To reduce the risk of stale or compromised keys, PAM360 supports **key rotation*
 2. Select the key > **Key Rotation**
 3. Choose whether to push private/public keys to the remote system
 
-![image.png](../images/image%2085.png)
+![image.png](images/image%2085.png)
 
 > ⚠️ Good practice: Enable expiry notifications to receive alerts before a key becomes outdated. This ensures continuous secure access.
 > 
 
-![image.png](../images/image%2086.png)
+![image.png](images/image%2086.png)
 
 ### Step 5: Restrict Commands Using Command Control
 
@@ -123,11 +123,11 @@ Here, you'll see:
 - **Commands**: All defined CLI commands
 - **Command Groups**: Logical groupings (e.g., "File System", "Basic Administration")
 
-![image.png](../images/image%2087.png)
+![image.png](images/image%2087.png)
 
-![image.png](../images/image%2088.png)
+![image.png](images/image%2088.png)
 
-![image.png](../images/image%2089.png)
+![image.png](images/image%2089.png)
 
 ### Step 6: Assign Command Groups
 
@@ -137,13 +137,13 @@ Here, you'll see:
     - "File System"
     - "Basic Administration"
 
-![image.png](../images/image%2090.png)
+![image.png](images/image%2090.png)
 
-![image.png](../images/image%2091.png)
+![image.png](images/image%2091.png)
 
 After setup, when `pamuser` logs in, they cannot type commands directly. Instead, they'll use a menu of approved commands from the PAM360 interface.
 
-![image.png](../images/image%2092.png)
+![image.png](images/image%2092.png)
 
 ### Conclusion
 
