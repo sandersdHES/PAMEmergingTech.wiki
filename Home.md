@@ -21,7 +21,7 @@ Welcome to the official documentation for our **Privileged Access Management (PA
 - [[Installation_configuration]]
 
 ### 🔹 Practical Use Cases
-- [[UsesCases]]
+- [[UseCases]]
 
 ### 🔹 Operational Monitoring
 - [[Monitoring_reporting]]
