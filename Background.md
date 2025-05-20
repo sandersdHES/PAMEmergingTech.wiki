@@ -62,11 +62,29 @@ To mitigate these risks, organizations rely on PAM tools that enforce strict con
 | AI/ML in PAM             | Behavior-based anomaly detection |
 | Unified Platforms        | Merging PAM, IAM, and secrets into one interface |
 
-## 2.3 Some privileged access incidents
+## 2.3 Why PAM Matters
+
+As organizations become increasingly reliant on digital infrastructure, the importance of securing privileged access has never been greater. Privileged Access Management (PAM) plays a vital role in reducing the risk of catastrophic data breaches by ensuring that only the right individuals—or systems—have access to the most sensitive areas of an IT environment, and only when necessary.
+
+Privileged accounts have expansive control: they can modify systems, access confidential data, disable security controls, and even create or delete user accounts. If compromised, these accounts become powerful tools for attackers to exploit. This makes them prime targets not just for external hackers, but also for malicious insiders or unintentional misuse.
+
+PAM matters because it:
+
+- **Reduces the Attack Surface**: By enforcing the principle of least privilege and removing always-on administrative rights, PAM minimizes the number of potential entry points for attackers.
+- **Mitigates Insider Threats**: Through session recording, approvals, and behavioral analytics, PAM ensures accountability and visibility into privileged user activity.
+- **Supports Regulatory Compliance**: Many industry regulations require strict control over privileged access, including audit trails and password policies.
+- **Improves Operational Security**: PAM tools automate tasks like password rotation, session management, and just-in-time access provisioning, reducing human error and improving workflow security.
+- **Enables Zero Trust Security**: PAM aligns with Zero Trust Architecture by treating every request for elevated access as untrusted until verified with contextual information and real-time risk assessment.
+
+In short, PAM is not just a technical tool—it is a strategic security pillar that protects an organization’s most valuable assets. Without it, even the best perimeter defenses can be undone by a single compromised privileged credential.
+
+The following real-world incidents further highlight the dangers of non-managed privileged access and demonstrate why PAM is no longer optional—it is essential.
+
+## 2.4 Some privileged access incidents
 
 To understand why privileged access remains a key problematic in today's IT ecosystem, let's go through recent incidents highlighting the potential threats and consequences of compromised privileged access.
 
-### 2.3.1 **Uber Admin Credential Compromise in 2022**
+### 2.4.1 **Uber Admin Credential Compromise in 2022**
 
 In 2022, a hacker successfully breached Uber's systems by stealing employee credentials using password-stealing malware combined with social engineering techniques. To bypass Multi-Factor Authentication (MFA), the attacker employed a method known as **MFA fatigue**. This tactic exploits the routine of employees frequently logging in and re-authenticating during their workday. The attacker bombarded the targeted employee with repeated MFA push notifications—often outside of working hours—hoping the victim would eventually approve a login request out of frustration or confusion.
 
@@ -80,7 +98,7 @@ Below is a scheme from the attack, provided by DNV Cyber :
 
 This incident showcases the danger of hardcoded credentials, over-privileged user access and the fact that even MFA can be bypassed with targeted social engineering.
 
-### 2.3.2 Tesla Data Leak in 2023
+### 2.4.2 Tesla Data Leak in 2023
 
 Two former Tesla employees leaked over **100 GB of sensitive information** affecting more than **75,000 individuals**. The compromised data included personally identifiable information such as names, Social Security numbers, bank details, and even **in-car recordings of customers**.
 
@@ -90,7 +108,7 @@ In an unrelated but equally concerning event, Tesla was reportedly targeted agai
 
 These incidents collectively highlight the importance of **robust data governance**, **access management**, and **ongoing monitoring** to protect against both insider threats and external attacks.
 
-### 2.3.3 **Dropbox Sign Service Account Breach in 2024**
+### 2.4.3 **Dropbox Sign Service Account Breach in 2024**
 
 In April 2024, Dropbox disclosed a security breach affecting Dropbox Sign (formerly HelloSign), its e-signature service. According to a blog post by the company : “Upon further investigation, we discovered that a threat actor had accessed data including Dropbox Sign customer information such as emails, usernames, phone numbers and hashed passwords, in addition to general account settings and certain authentication information such as API keys, OAuth tokens, and multi-factor authentication”
 
