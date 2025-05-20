@@ -1,4 +1,4 @@
-# Conclusion
+# 9. Conclusion
 Privileged access is one of the most critical areas to secure in any IT environment, as seen all the way in this documentation. The accounts with elevated rights—whether domain admins, local root users, or cloud superusers—are the keys to the most critical infrastructures in a company. If these accounts are compromised, the impact is often catastrophic, for the company's reputation or the employee's / customer's data. That’s why modern cybersecurity strategies increasingly rely on the principle of least privilege, Just-in-Time (JIT) access, and the Zero Trust model.
 
 Zero Trust reframes the security posture around one core assumption: never trust, always verify. It demands that every access request, even from inside the network, must be authenticated, authorized, and continuously validated. Privileged Access Management (PAM) is the operational pillar that puts these concepts into action—by restricting, monitoring, and automating access to critical systems.
