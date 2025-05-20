@@ -19,26 +19,26 @@ Privileged Access Management (PAM) is a specialized area of cybersecurity that f
 
 To mitigate these risks, organizations rely on PAM tools that enforce strict controls over how privileged access is granted, used, and audited. The field of PAM has evolved significantly over the past two decades—driven by regulatory requirements, security breaches, and the rise of new technologies like cloud computing and DevOps. The following timeline outlines the major milestones in PAM's development and its growing role in modern cybersecurity.
 
-### 2.2.1 Early 2000s – Origins
+### Early 2000s – Origins
 - PAM emerges to fill gaps in Identity and Access Management (IAM).
 - First tools focused on **password vaulting** for superuser accounts.
 - **CyberArk** and similar vendors began offering secure password safes.
 - Regulatory drivers: **SOX (2002)** and **PCI DSS (2004)**.
 - Common features: password checkout, scheduled rotation, audit logs.
 
-### 2.2.2 Late 2000s – Session Management and Compliance
+### Late 2000s – Session Management and Compliance
 - PAM adds **proxy-based session management** and **MFA for admins**.
 - **Insider threats** (e.g., Terry Childs, 2008) expose admin abuse risks.
 - Regulations begin demanding **session recording** and individual accountability.
 - **Application-to-application credential management** appears.
 
-### 2.2.3 2010–2015 – Integration and Policy Enforcement
+### 2010–2015 – Integration and Policy Enforcement
 - PAM integrates with SIEMs, ticketing, and IAM tools.
 - **Privileged Elevation & Delegation Management (PEDM)** expands.
 - Features: fine-grained **policy-based access**, **contextual controls**, and **session termination**.
 - Rise of **User Behavior Analytics (UBA/UEBA)** for admin behavior monitoring.
 
-### 2.2.3 2015–2020 – Cloud and Zero Trust
+### 2015–2020 – Cloud and Zero Trust
 - **Cloud-ready PAM** for AWS, Azure, Kubernetes, etc.
 - **Just-In-Time (JIT)** and **ephemeral access** models gain popularity.
 - Integration with **Zero Trust** architectures:
@@ -46,7 +46,7 @@ To mitigate these risks, organizations rely on PAM tools that enforce strict con
   - Continuous verification
   - Eliminate standing admin accounts
 
-### 2.2.4 2020s – AI, DevOps, and PAM Convergence
+### 2020s – AI, DevOps, and PAM Convergence
 - **AI-driven threat detection** identifies anomalous admin behavior.
 - PAM integrates into **DevOps pipelines** for secrets and script control.
 - Focus on **non-human identities**, **API key management**, and **machine-to-machine access**.
