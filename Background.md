@@ -13,9 +13,60 @@ This gap leaves organizations vulnerable to common attack techniques such as:
 - **Golden Ticket** attacks that forge Kerberos tickets to impersonate users
 - **Shadow Admins**, or hidden accounts with excessive privileges that bypass standard oversight
 
-## 2.2 Some privileged access incidents
+## A Brief History and Technical Evolution of Privileged Access Management (PAM)
 
-### 2.2.1 **Uber Admin Credential Compromise in 2022**
+Privileged Access Management (PAM) is a specialized area of cybersecurity that focuses on securing, controlling, and monitoring access to critical systems and sensitive data by users with elevated permissions—often referred to as “privileged accounts.” These accounts, such as system administrators, database admins, or cloud root users, have the power to bypass standard security controls. Because of their high level of access, they are frequent targets of both insider threats and external attacks.
+
+To mitigate these risks, organizations rely on PAM tools that enforce strict controls over how privileged access is granted, used, and audited. The field of PAM has evolved significantly over the past two decades—driven by regulatory requirements, security breaches, and the rise of new technologies like cloud computing and DevOps. The following timeline outlines the major milestones in PAM's development and its growing role in modern cybersecurity.
+
+### Early 2000s – Origins
+- PAM emerges to fill gaps in Identity and Access Management (IAM).
+- First tools focused on **password vaulting** for superuser accounts.
+- **CyberArk** and similar vendors began offering secure password safes.
+- Regulatory drivers: **SOX (2002)** and **PCI DSS (2004)**.
+- Common features: password checkout, scheduled rotation, audit logs.
+
+### Late 2000s – Session Management and Compliance
+- PAM adds **proxy-based session management** and **MFA for admins**.
+- **Insider threats** (e.g., Terry Childs, 2008) expose admin abuse risks.
+- Regulations begin demanding **session recording** and individual accountability.
+- **Application-to-application credential management** appears.
+
+### 2010–2015 – Integration and Policy Enforcement
+- PAM integrates with SIEMs, ticketing, and IAM tools.
+- **Privileged Elevation & Delegation Management (PEDM)** expands.
+- Features: fine-grained **policy-based access**, **contextual controls**, and **session termination**.
+- Rise of **User Behavior Analytics (UBA/UEBA)** for admin behavior monitoring.
+
+### 2015–2020 – Cloud and Zero Trust
+- **Cloud-ready PAM** for AWS, Azure, Kubernetes, etc.
+- **Just-In-Time (JIT)** and **ephemeral access** models gain popularity.
+- Integration with **Zero Trust** architectures:
+  - Enforce least privilege
+  - Continuous verification
+  - Eliminate standing admin accounts
+
+### 2020s – AI, DevOps, and PAM Convergence
+- **AI-driven threat detection** identifies anomalous admin behavior.
+- PAM integrates into **DevOps pipelines** for secrets and script control.
+- Focus on **non-human identities**, **API key management**, and **machine-to-machine access**.
+- **Unified identity platforms** combine PAM and IAM.
+
+### Emerging Trends
+
+| Trend                     | Description |
+|--------------------------|-------------|
+| Cloud-Native PAM         | Managing cloud consoles, containers, and dynamic workloads |
+| Zero Standing Privilege  | JIT access with automatic expiration |
+| DevOps Integration       | Secrets management for pipelines and automation |
+| AI/ML in PAM             | Behavior-based anomaly detection |
+| Unified Platforms        | Merging PAM, IAM, and secrets into one interface |
+
+## 2.3 Some privileged access incidents
+
+To understand why privileged access remains a key problematic in today's IT ecosystem, let's go through recent incidents highlighting the potential threats and consequences of compromised privileged access.
+
+### 2.3.1 **Uber Admin Credential Compromise in 2022**
 
 In 2022, a hacker successfully breached Uber's systems by stealing employee credentials using password-stealing malware combined with social engineering techniques. To bypass Multi-Factor Authentication (MFA), the attacker employed a method known as **MFA fatigue**. This tactic exploits the routine of employees frequently logging in and re-authenticating during their workday. The attacker bombarded the targeted employee with repeated MFA push notifications—often outside of working hours—hoping the victim would eventually approve a login request out of frustration or confusion.
 
@@ -29,7 +80,7 @@ Below is a scheme from the attack, provided by DNV Cyber :
 
 This incident showcases the danger of hardcoded credentials, over-privileged user access and the fact that even MFA can be bypassed with targeted social engineering.
 
-### 2.2.2 Tesla Data Leak in 2023
+### 2.3.2 Tesla Data Leak in 2023
 
 Two former Tesla employees leaked over **100 GB of sensitive information** affecting more than **75,000 individuals**. The compromised data included personally identifiable information such as names, Social Security numbers, bank details, and even **in-car recordings of customers**.
 
@@ -39,7 +90,7 @@ In an unrelated but equally concerning event, Tesla was reportedly targeted agai
 
 These incidents collectively highlight the importance of **robust data governance**, **access management**, and **ongoing monitoring** to protect against both insider threats and external attacks.
 
-### 2.2.3 **Dropbox Sign Service Account Breach in 2024**
+### 2.3.3 **Dropbox Sign Service Account Breach in 2024**
 
 In April 2024, Dropbox disclosed a security breach affecting Dropbox Sign (formerly HelloSign), its e-signature service. According to a blog post by the company : “Upon further investigation, we discovered that a threat actor had accessed data including Dropbox Sign customer information such as emails, usernames, phone numbers and hashed passwords, in addition to general account settings and certain authentication information such as API keys, OAuth tokens, and multi-factor authentication”
 
