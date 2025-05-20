@@ -65,3 +65,5 @@ This incident underscores the importance of proactive security governance, espec
 - https://www.kiteworks.com/cybersecurity-risk-management/dropbox-sign-breach/
 - https://sign.dropbox.com/blog/a-recent-security-incident-involving-dropbox-sign
 - https://www.filecloud.com/blog/2024/07/when-giants-fall-the-lessons-from-the-dropbox-data-breach/
+- https://www.cyberark.com/what-is/privileged-access-management/
+- https://www.gartner.com/en/articles/why-and-how-to-prioritize-privileged-access-management/
