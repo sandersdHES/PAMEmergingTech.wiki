@@ -32,7 +32,7 @@ Network Security Groups (NSGs) were configured to tightly control traffic betwee
 
 ### 4.3 Visual Architecture from our lab
 
-![image](https://github.com/user-attachments/assets/2326d731-bb3c-4682-9ebb-0060ee91dc8e)
+![image](https://github.com/user-attachments/assets/35352feb-6d6e-4238-ae94-be893d9b1841)
 
 ### 4.4 Visual Architecture Template from ManageEngine
 
