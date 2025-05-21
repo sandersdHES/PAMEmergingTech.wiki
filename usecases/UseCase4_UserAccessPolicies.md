@@ -113,9 +113,6 @@ To go further and restrict access based on time, approval, or session, enable **
 
 Click **Save & Activate**
 
-> If you had ManageEngine ADManager Plus, you could also configure **Just-In-Time (JIT) privilege elevation** for Windows Domain accounts—but it’s not available in this setup.
-> 
-
 ### Step 5: Test the Access Request Process
 
 1. Log back in as the Password User
